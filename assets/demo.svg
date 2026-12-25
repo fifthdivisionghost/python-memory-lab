@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="296" viewBox="0 0 560 296" role="img" aria-label="Python Memory Lab terminal session">
+<rect x=".5" y=".5" width="559" height="295" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 36V11A10 10 0 0 1 11 1H549A10 10 0 0 1 559 11V36Z" fill="#161b22"/>
+<rect x="1" y="36" width="558" height="2" fill="#34d399"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f57"/><circle cx="40" cy="19" r="6" fill="#febc2e"/><circle cx="60" cy="19" r="6" fill="#28c840"/>
+<text x="280.0" y="23" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="13">python-memory-lab</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">
+<text x="24" y="64" xml:space="preserve" style="white-space:pre"><tspan fill="#8b949e">$ python3 references.py</tspan></text>
+<text x="24" y="84" xml:space="preserve" style="white-space:pre">Aliasing       : ([10, 20, 30], [10, 20, 30], True)</text>
+<text x="24" y="104" xml:space="preserve" style="white-space:pre">Rebinding      : ([10, 20], [99])</text>
+<text x="24" y="124" xml:space="preserve" style="white-space:pre">Shallow, deep  : ([[100, 2], [3, 4]], [[1, 2], [3, 4]])</text>
+<text x="24" y="144" xml:space="preserve" style="white-space:pre">Shared rows    : ([[7, 0], [7, 0]], [[7, 0], [0, 0]])</text>
+<text x="24" y="184" xml:space="preserve" style="white-space:pre"><tspan fill="#8b949e">$ python3 functions.py</tspan></text>
+<text x="24" y="204" xml:space="preserve" style="white-space:pre">Trap : [1, 2] [1, 2]</text>
+<text x="24" y="224" xml:space="preserve" style="white-space:pre">Fixed: [1] [2]</text>
+<text x="24" y="244" xml:space="preserve" style="white-space:pre">16</text>
+<text x="24" y="264" xml:space="preserve" style="white-space:pre">name=Pune, code=411</text>
+</g>
+</svg>
